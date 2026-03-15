@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG FOCUS - SNES Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚔️ RPG FOCUS</h1>
+        <p>LEVEL UP YOUR LIFE</p>
+    </header>
+
+    <main>
+        <section id="quest-input">
+            <input type="text" id="task-name" placeholder="MISION...">
+            <input type="text" id="reward-name" placeholder="PREMIO...">
+            
+            <select id="task-category">
+                <option value="Fuerza">FUERZA</option>
+                <option value="Inteligencia">INTELIGENCIA</option>
+                <option value="Disciplina">DISCIPLINA</option>
+                <option value="Salud">SALUD</option>
+                <option value="Social">SOCIAL</option>
+            </select>
+
+            <button id="add-quest">ACEPTAR</button>
+        </section>
+
+        <section id="quest-log">
+            <ul id="task-list"></ul>
+        </section>
+
+        <section id="stats-container">
+            <h3>📈 STATUS</h3>
+            
+            <div class="stat-row">
+                <div class="stat-info">
+                    <span>FUERZA</span>
+                    <span>LVL:<span id="lvl-Fuerza">1</span></span>
+                </div>
+                <div class="bar">
+                    <div id="bar-Fuerza" class="fill"></div>
+                    <span class="bar-number" id="num-Fuerza">0/100</span>
+                </div>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat-info">
+                    <span>INTELIGENCIA</span>
+                    <span>LVL:<span id="lvl-Inteligencia">1</span></span>
+                </div>
+                <div class="bar">
+                    <div id="bar-Inteligencia" class="fill"></div>
+                    <span class="bar-number" id="num-Inteligencia">0/100</span>
+                </div>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat-info">
+                    <span>DISCIPLINA</span>
+                    <span>LVL:<span id="lvl-Disciplina">1</span></span>
+                </div>
+                <div class="bar">
+                    <div id="bar-Disciplina" class="fill"></div>
+                    <span class="bar-number" id="num-Disciplina">0/100</span>
+                </div>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat-info">
+                    <span>SALUD</span>
+                    <span>LVL:<span id="lvl-Salud">1</span></span>
+                </div>
+                <div class="bar">
+                    <div id="bar-Salud" class="fill"></div>
+                    <span class="bar-number" id="num-Salud">0/100</span>
+                </div>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat-info">
+                    <span>SOCIAL</span>
+                    <span>LVL:<span id="lvl-Social">1</span></span>
+                </div>
+                <div class="bar">
+                    <div id="bar-Social" class="fill"></div>
+                    <span class="bar-number" id="num-Social">0/100</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
